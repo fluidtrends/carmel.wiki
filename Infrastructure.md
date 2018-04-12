@@ -1,0 +1,1 @@
+Managing (adding, deleting, editing) cloud and blockchain services and deploying to them from Carmel.
