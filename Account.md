@@ -1,0 +1,1 @@
+Each Carmel member has a personal account where they can manage their profile and settings.
