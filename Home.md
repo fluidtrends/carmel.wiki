@@ -1,1 +1,1 @@
-Welcome to the Carmel wiki. This resource is intended as a guide for developers looking to interact directly with Carmel software.
+Welcome to the Carmel wiki. This resource is intended as a guide for developers looking to contribute and bring more value to Carmel.
