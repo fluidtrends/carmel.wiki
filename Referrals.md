@@ -1,0 +1,1 @@
+Each Carmel stake holder has a referral link that can be shared to earn tokens for referring new members.
