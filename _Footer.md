@@ -1,1 +1,1 @@
-Thanks for visiting the [Carmel Wiki](https://github.com/fluidtrends/carmel/wiki) - come talk to us on [Telegram](https://t.me/carmelplatform) and meet the rest of the community, oh and definitely join us online at [carmel.io](https://carmel.io)
+Thanks for visiting the [Carmel Wiki](https://github.com/fluidtrends/carmel/wiki) - come talk to us on [Telegram](https://t.me/carmelplatform) and meet the rest of the community, oh and definitely join us online at [carmel.io](https://carmel.io) - keep on being awesome.
