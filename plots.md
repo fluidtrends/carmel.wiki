@@ -22,6 +22,9 @@ The Carmel Story is made up of several plots, interconnected and interdependent.
 [![](https://github.com/fluidtrends/carmel/blob/content/images/set-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/setup)
 [![](https://github.com/fluidtrends/carmel/blob/content/images/soc-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/social)
 [![](https://github.com/fluidtrends/carmel/blob/content/images/str-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/story)
+[![](https://github.com/fluidtrends/carmel/blob/content/images/tok-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/tokens)
+[![](https://github.com/fluidtrends/carmel/blob/content/images/vot-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/voting)
+[![](https://github.com/fluidtrends/carmel/blob/content/images/wrk-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/workspaces)
 
 1. [The Achievements Plot](https://github.com/fluidtrends/carmel/wiki/achievements) (**ACH**) 
 2. [The Account Plot](https://github.com/fluidtrends/carmel/wiki/account) (**ACT**)
