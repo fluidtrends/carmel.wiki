@@ -1,0 +1,1 @@
+All the platform, including, web, desktop and mobile apps need to be available in major languages.
