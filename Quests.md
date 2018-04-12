@@ -1,0 +1,1 @@
+Community activities aimed to grow the community and bring in new members or add more value to the platform.
