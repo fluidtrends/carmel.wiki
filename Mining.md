@@ -1,0 +1,1 @@
+The processes required to mine the data produced by the community and extract meaning from it.
