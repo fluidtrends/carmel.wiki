@@ -1,5 +1,5 @@
-# Plots
-* [Setup](https://github.com/fluidtrends/carmel/wiki/Setup)
+# Carmel Plots
+* [1. The Setup Plot](https://github.com/fluidtrends/carmel/wiki/setup)
 * [Infrastructure](https://github.com/fluidtrends/carmel/wiki/Infrastructure)
 * [Workspaces](https://github.com/fluidtrends/carmel/wiki/Workspaces)
 * [Authoring](https://github.com/fluidtrends/carmel/wiki/Authoring)
