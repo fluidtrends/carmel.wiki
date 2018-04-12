@@ -1,0 +1,1 @@
+Every Carmel member can earn a variety of badges based on different kind of achievements.
