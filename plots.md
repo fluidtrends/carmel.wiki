@@ -1,4 +1,4 @@
-# The Carmel Plots
+# The Carmel Story Plots
 
 The Carmel Story is made up of several plots, interconnected and interdependent. Each plot is a separate storyline that is weaved together with the rest of the plots and brings clarity to one particular aspect of the story.
 
