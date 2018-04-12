@@ -1,0 +1,1 @@
+The process of creating a Challenge and publishing it, as well as editing it later on.
