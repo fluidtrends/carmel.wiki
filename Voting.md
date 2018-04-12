@@ -1,0 +1,1 @@
+Carmel stake holders can vote on the quality of challenges to move them up or down in relevance.
