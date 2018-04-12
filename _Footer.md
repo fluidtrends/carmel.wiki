@@ -1,0 +1,1 @@
+Thanks for visiting the **Carmel Wiki** - come talk to us on [Telegram](https://t.me/carmelplatform] and definitely joining us online at [carmel.io](https://carmel.io)
