@@ -1,1 +1,0 @@
-The process of setting up your Carmel Account and environment, especially in the Studio, when first starting out.
