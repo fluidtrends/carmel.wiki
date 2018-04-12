@@ -1,0 +1,1 @@
+The process of finding the next challenge to take, primarily based on relevance score and also on categories.
