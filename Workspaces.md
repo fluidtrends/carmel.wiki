@@ -1,0 +1,1 @@
+Managing (adding, deleting, editing) Carmel Learning Workspaces that can contain projects.
