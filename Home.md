@@ -7,7 +7,27 @@ Wiki Navigation
 
 
 ### Plots
- * Setup
 * Setup
-* Setup
-* Setup
+* Infrastucture
+* Workspaces
+* Authoring
+* Learning
+* Auditing
+* Story
+* Voting
+* Discovery
+* Bounties
+* Referrals
+* Account
+* Buying
+* Security
+* Quests
+* Badges
+* Achievements
+* Tokens
+* Operations
+* Communication
+* Minning
+* Modeling
+* Localization
+* Social
