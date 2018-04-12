@@ -2,7 +2,9 @@
 
 The Carmel Story is made up of several plots, interconnected and interdependent. Each plot is a separate storyline that is weaved together with the rest of the plots and brings clarity to one particular aspect of the story.
 
-1. [The Achievements Plot](https://github.com/fluidtrends/carmel/wiki/achievements) (**ACH**)
+[![](https://github.com/fluidtrends/carmel/blob/content/images/plot-ach.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/achievements)
+
+1. [The Achievements Plot](https://github.com/fluidtrends/carmel/wiki/achievements) (**ACH**) 
 2. [The Account Plot](https://github.com/fluidtrends/carmel/wiki/account) (**ACT**)
 3. [The Auditing Plot](https://github.com/fluidtrends/carmel/wiki/auditing) (**AUD**)
 4. [The Authoring Plot](https://github.com/fluidtrends/carmel/wiki/authoring) (**AUT**)
