@@ -1,0 +1,1 @@
+Every Carmel Learner has a personal story that grows as they keep learning and is visible on their profile.
