@@ -1,0 +1,1 @@
+Carmel stake holders can earn Carmel Bounty Points for contributing to the platform.
