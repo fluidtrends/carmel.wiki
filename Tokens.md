@@ -1,0 +1,1 @@
+The entire Carmel Economy depends on the Carmel Tokens, Carmel XPs and Carmel BPs and how they function.
