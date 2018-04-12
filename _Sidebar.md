@@ -1,1 +1,2 @@
-PLotss
+# Plots
+1. Setup
