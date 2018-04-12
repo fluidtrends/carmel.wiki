@@ -2,11 +2,10 @@
 
 The Carmel Story is made up of several plots, interconnected and interdependent. Each plot is a separate storyline that is weaved together with the rest of the plots and brings clarity to one particular aspect of the story.
 
-[![](https://github.com/fluidtrends/carmel/blob/content/images/plot-ach.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/achievements)
-[![](https://github.com/fluidtrends/carmel/blob/content/images/plot-act.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/account)
-[![](https://github.com/fluidtrends/carmel/blob/content/images/plot-aud.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/auditing)
-[![](https://github.com/fluidtrends/carmel/blob/content/images/plot-com.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/communication)
-[![](https://github.com/fluidtrends/carmel/blob/content/images/plot-inf.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/infrastructure)
+[![](https://github.com/fluidtrends/carmel/blob/content/images/ach-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/achievements)
+[![](https://github.com/fluidtrends/carmel/blob/content/images/act-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/account)
+[![](https://github.com/fluidtrends/carmel/blob/content/images/aud-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/auditing)
+[![](https://github.com/fluidtrends/carmel/blob/content/images/bdg-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/auditing)
 
 1. [The Achievements Plot](https://github.com/fluidtrends/carmel/wiki/achievements) (**ACH**) 
 2. [The Account Plot](https://github.com/fluidtrends/carmel/wiki/account) (**ACT**)
