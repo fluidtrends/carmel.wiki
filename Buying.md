@@ -1,0 +1,1 @@
+The process of actually buying tokens and topping up the Carmel Wallet.
