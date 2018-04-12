@@ -1,0 +1,1 @@
+The process of taking a challenge and earning Carmel XP.
