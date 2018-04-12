@@ -7,9 +7,9 @@ Wiki Navigation
 
 
 ### Plots
-* Setup
-* Infrastucture
-* Workspaces
+* [Setup](https://github.com/fluidtrends/carmel/wiki/Setup)
+* [Infrastructure](https://github.com/fluidtrends/carmel/wiki/Infrastructure)
+* [Workspaces](https://github.com/fluidtrends/carmel/wiki/Workspaces)
 * Authoring
 * Learning
 * Auditing
