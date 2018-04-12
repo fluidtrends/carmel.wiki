@@ -6,6 +6,10 @@ The Carmel Story is made up of several plots, interconnected and interdependent.
 [![](https://github.com/fluidtrends/carmel/blob/content/images/act-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/account)
 [![](https://github.com/fluidtrends/carmel/blob/content/images/aud-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/auditing)
 [![](https://github.com/fluidtrends/carmel/blob/content/images/bdg-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/auditing)
+[![](https://github.com/fluidtrends/carmel/blob/content/images/bnt-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/bounties)
+[![](https://github.com/fluidtrends/carmel/blob/content/images/buy-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/buying)
+[![](https://github.com/fluidtrends/carmel/blob/content/images/com-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/communication)
+[![](https://github.com/fluidtrends/carmel/blob/content/images/dis-plot.png?raw=true)](https://github.com/fluidtrends/carmel/wiki/discovery)
 
 1. [The Achievements Plot](https://github.com/fluidtrends/carmel/wiki/achievements) (**ACH**) 
 2. [The Account Plot](https://github.com/fluidtrends/carmel/wiki/account) (**ACT**)
