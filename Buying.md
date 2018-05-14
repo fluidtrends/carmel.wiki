@@ -26,5 +26,9 @@ The Guest sends the Ethereum Transaction through MetaMask by simply confirming t
 
 ### Step 6: Verifying The Transaction
 
-The Ethereum Blockchain goes about the verification process as usual, kicking of a process that can last anywhere between a couple of minutes and a couple of hours, depending on the traffic.
+The Ethereum Blockchain goes about the verification process as usual, kicking off a process that can last anywhere between a couple of minutes and a couple of hours, depending on the traffic. As soon as the transaction is successful and has underwent approximately 20 verifications, Carmel adds a second layer of verification, within 5 minutes or less of the initial Blockchain verification. Carmel checks the transaction's Input Data which holds an encrypted Carmel Purchase Key to  ensure that the transaction was not tampered with before being sent and to match it to the Carmel Guest profile created at the moment of purchase.
+
+### Step 7: Creating The Credits
+
+As soon as the transaction is completely verified, both by Ethereum and by Carmel, the Guest profile is credited with Carmel Credits that can be redeemed by the Guest, after they create a Carmel Account with that email address and after they verify their email address.
 
