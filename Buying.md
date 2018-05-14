@@ -20,8 +20,11 @@ The Guest chooses a payment method, selecting between MetaMask and MyEtherWallet
 
 The Guest initiates the checkout process. If the payment method selected was MetaMask, then Carmel invokes MetaMask and a new MetaMask pop-up is launched asking the Guest to confirm their transaction. Otherwise, if the selected payment method was MyEtherWallet, Carmel redirects the Guest to MyMetaMask with all the required Ethereum Transaction fields pre-filled.
 
-### Step 5: Sending the transaction
+### Step 5: Sending The Transaction
 
 The Guest sends the Ethereum Transaction through MetaMask by simply confirming the transaction details in the pop-up that Carmel opens. If MyMetaMask was chosen instead as a payment option, the Guest simply sends the Ethereum Transaction through MyMetaMask in the browser window that Carmel opened and pre-filled with all the transaction details.
 
+### Step 6: Verifying The Transaction
+
+The Ethereum Blockchain goes about the verification process as usual, kicking of a process that can last anywhere between a couple of minutes and a couple of hours, depending on the traffic.
 
