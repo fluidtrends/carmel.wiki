@@ -26,7 +26,7 @@ vagrant box remove carmel/hobbiton
 **Chunky**
 Reduce the time of installing node modules:
 From hobbiton:  
-`rm -rf node_modules/  `
+`rm -rf node_modules/`  
 `cp -r ../node_modules/babel-preset* node_modules/  `
 `cp -r ../node_modules/react-dom-chunky/ node_modules/  `
 
