@@ -5,8 +5,8 @@
 colors: https://www.materialui.co/colors
 
 **Git commands**
-git clone https://github.com/fluidtrends/carmel.git
 
+git clone https://github.com/fluidtrends/carmel.git  
 git status
 
 git checkout -b _your_branch_
