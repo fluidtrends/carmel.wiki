@@ -1,20 +1,15 @@
 # This page contains all new concepts learnt during the internship from interns to interns.
 
-**MaterialUI colors: https://www.materialui.co/colors**
+**MaterialUI**
 
+colors: https://www.materialui.co/colors
+
+**Git commands**
 git clone https://github.com/fluidtrends/carmel.git
-
 git status
-
-git checkout -b adrien-v05
-
-upgrade Chunky to the latest version 
-npm i -g chunky-cli
-
+git checkout -b _your_branch_
 git add . --all
-
-git commit -am "Ignored package-lock.json (#218)"
-
-git push origin adrien-v0.5
-
-git merge adrien-v0.5
+git commit -am "Comments about the commit you are doing(#issue_number)"
+git push origin _your_branch_
+git checkout master
+git merge _your_branch_
