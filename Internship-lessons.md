@@ -8,6 +8,7 @@ colors: https://www.materialui.co/colors
 
 `git clone https://github.com/fluidtrends/carmel.git`  
 `git status`  
+`git pull`  
 `git checkout -b your_branch`  
 `git add . --all`  
 `git commit -am "Details about the commit you are doing(#issue_number)"`  
