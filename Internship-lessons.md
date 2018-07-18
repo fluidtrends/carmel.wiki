@@ -24,7 +24,8 @@ colors: https://www.materialui.co/colors
 `vagrant halt`  
 `vagrant box remove carmel/hobbiton`  
 
-**Chunky**  
+**Chunky**
+  
 Reduce the time of installing node modules,by running the below commands from hobbiton:  
 `rm -rf node_modules/`  
 `cp -r ../node_modules/babel-preset* node_modules/`  
