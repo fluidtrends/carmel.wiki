@@ -17,15 +17,14 @@ colors: https://www.materialui.co/colors
 
 **Vagrant**
 
-vagrant box list  
-vagrant up  
-vagrant ssh  
-vagrant halt  
-vagrant box remove carmel/hobbiton  
+`vagrant box list`  
+`vagrant up`  
+`vagrant ssh`  
+`vagrant halt`  
+`vagrant box remove carmel/hobbiton`  
 
 **Chunky**
-Reduce the time of installing node modules:
-From hobbiton:  
+Reduce the time of installing node modules,by running the below commands from hobbiton:  
 `rm -rf node_modules/`  
 `cp -r ../node_modules/babel-preset* node_modules/`  
 `cp -r ../node_modules/react-dom-chunky/ node_modules/`  
