@@ -8,12 +8,12 @@ colors: https://www.materialui.co/colors
 
 `git clone https://github.com/fluidtrends/carmel.git`  
 `git status`  
-`git checkout -b _your_branch`_  
+`git checkout -b your_branch`  
 `git add . --all`  
 `git commit -am "Details about the commit you are doing(#issue_number)"`  
-`git push origin _your_branch_`  
+`git push origin your_branch`  
 `git checkout master`  
-`git merge _your_branch_`  
+`git merge your_branch`  
 
 **Vagrant**
 
