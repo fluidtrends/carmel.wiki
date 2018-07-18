@@ -14,3 +14,12 @@ git commit -am "Comments about the commit you are doing(#issue_number)"
 git push origin _your_branch_  
 git checkout master  
 git merge _your_branch_  
+
+**Vagrant**
+
+vagrant box list  
+vagrant up  
+vagrant ssh  
+vagrant halt  
+vagrant box remove carmel/hobbiton  
+ 
