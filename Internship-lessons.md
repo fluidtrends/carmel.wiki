@@ -6,10 +6,17 @@ colors: https://www.materialui.co/colors
 
 **Git commands**
 git clone https://github.com/fluidtrends/carmel.git
+
 git status
+
 git checkout -b _your_branch_
+
 git add . --all
+
 git commit -am "Comments about the commit you are doing(#issue_number)"
+
 git push origin _your_branch_
+
 git checkout master
+
 git merge _your_branch_
