@@ -28,7 +28,7 @@ colors: https://www.materialui.co/colors
   
 Reduce the time of installing node modules,by running the below commands from hobbiton:  
 `rm -rf node_modules/`  
-`mkdir node_modules
+`mkdir node_modules`  
 `cp -r ../node_modules/babel-preset* node_modules/`  
 `cp -r ../node_modules/react-dom-chunky/ node_modules/`  
 
