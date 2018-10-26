@@ -7,9 +7,9 @@ This resource is intended as a guide for all Carmel Contributors looking to add 
 
 1. [The Carmel Story Plots](https://github.com/fluidtrends/carmel/wiki/plots)
 
-Carmel Website - www.carmel.io
-Carmel Desktop Studio
-Carmel Cloud backend - firebase struct + serverless api
-Carmel Dev ops 
-Carmel Eos smart contract
-Carmel Mobile app
+### Carmel Website - www.carmel.io
+### Carmel Desktop Studio
+### Carmel Cloud backend - firebase struct + serverless api
+### Carmel Dev ops 
+### Carmel Eos smart contract
+### Carmel Mobile app
